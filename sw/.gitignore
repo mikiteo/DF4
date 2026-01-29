@@ -1,0 +1,5 @@
+# generated Vitis workspace
+project/
+
+# junk files
+dfx_runtime.txt
